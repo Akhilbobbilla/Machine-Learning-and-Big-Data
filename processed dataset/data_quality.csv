@@ -1,0 +1,12 @@
+Column,DataType,Missing_Percentage,Total_Rows,Train_Rows,Test_Rows,Shuffle_Partitions
+Rndrng_Prvdr_State_Abrvtn,StringType(),0.0,10000,8046,1954,201
+Rndrng_Prvdr_Type,StringType(),0.0,10000,8046,1954,201
+HCPCS_Cd,StringType(),0.0,10000,8046,1954,201
+Place_Of_Srvc,StringType(),0.0,10000,8046,1954,201
+Tot_Benes,DoubleType(),0.0,10000,8046,1954,201
+Tot_Srvcs,DoubleType(),0.0,10000,8046,1954,201
+Tot_Bene_Day_Srvcs,DoubleType(),0.0,10000,8046,1954,201
+Avg_Sbmtd_Chrg,DoubleType(),0.0,10000,8046,1954,201
+Avg_Mdcr_Alowd_Amt,DoubleType(),0.0,10000,8046,1954,201
+payment_ratio,DoubleType(),0.0,10000,8046,1954,201
+Avg_Mdcr_Pymt_Amt,DoubleType(),0.0,10000,8046,1954,201
